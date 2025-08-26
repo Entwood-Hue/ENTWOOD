@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Entwood – Accessible Holiday Let in Little Petherick, Cornwall</title>
+  <meta name="description" content="Dog‑friendly, accessible 3‑bed holiday let in Little Petherick, near Wadebridge & Padstow. Through‑floor lift, wetroom, accessible kitchen, decking, and parking for two." />
+  <style>
+    :root {
+      --bg: #fafafa;
+      --fg: #1f2937;
+      --muted: #6b7280;
+      --brand: #0ea5e9;
+      --brand-2: #0369a1;
+      --card: #ffffff;
+      --ring: rgba(14,165,233,0.35);
+      --ok: #16a34a;
+      --warn: #ca8a04;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--fg); font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji"; }
+    a { color: var(--brand-2); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 1.25rem; }
+    header { position: sticky; top: 0; background: rgba(255,255,255,0.9); backdrop-filter: saturate(180%) blur(6px); border-bottom: 1px solid #e5e7eb; z-index: 10; }
+    .nav { display: flex; gap: 1rem; align-items: center; justify-content: space-between; }
+    .logo { font-weight: 800; letter-spacing: 0.3px; font-size: 1.1rem; }
+    .nav a { padding: .5rem .75rem; border-radius: .75rem; }
+    .nav a.cta { background: var(--brand); color: #fff; box-shadow: 0 2px 10px rgba(14,165,233,.2); }
+    .nav a.cta:hover { background: var(--brand-2); text-decoration: none; }
+
+    .hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 1rem; align-items: center; padding: 2rem 0; }
+    .hero h1 { font-size: clamp(1.6rem, 3vw, 2.6rem); margin: 0 0 .5rem; }
+    .hero p { color: var(--muted); font-size: 1.05rem; }
+    .card { background: var(--card); border: 1px solid #e5e7eb; border-radius: 1rem; padding: 1rem; box-shadow: 0 2px 10px rgba(0,0,0,.03); }
+    .grid { display: grid; gap: 1rem; }
+    .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    .grid-2 { grid-template-columns: repeat(2, 1fr); }
+
+    .pill { display: inline-flex; gap:.5rem; align-items:center; padding: .25rem .6rem; border-radius: 999px; background: #e0f2fe; color: #0c4a6e; font-size: .85rem; }
+
+    .feature { display:flex; gap:.75rem; align-items:flex-start; }
+    .feature .icon { font-size: 1.25rem; line-height: 1; }
+
+    .section { padding: 2rem 0; }
+    h2 { margin: 0 0 1rem; font-size: clamp(1.3rem, 2.6vw, 1.8rem); }
+
+    .rates table { width: 100%; border-collapse: collapse; }
+    .rates th, .rates td { border-bottom: 1px solid #e5e7eb; padding: .6rem .5rem; text-align: left; }
+    .rates th { background: #f8fafc; }
+
+    .booking .group { margin-bottom: .8rem; }
+    label { display:block; font-weight: 600; margin-bottom: .35rem; }
+    input, select, textarea, button { width: 100%; padding: .7rem .8rem; border-radius: .75rem; border: 1px solid #d1d5db; background: #fff; font: inherit; }
+    input:focus, select:focus, textarea:focus { outline: none; border-color: var(--brand); box-shadow: 0 0 0 4px var(--ring); }
+    .row { display:grid; gap: .75rem; grid-template-columns: repeat(2,1fr); }
+    .muted { color: var(--muted); }
+    .inline { display: inline; }
+    .cta-btn { background: var(--brand); color: #fff; border: none; cursor: pointer; font-weight: 700; }
+    .cta-btn:hover { background: var(--brand-2); }
+
+    .notice { padding:.75rem .9rem; border-radius:.75rem; background:#fef9c3; border:1px solid #fde68a; }
+    .good { color: var(--ok); font-weight: 700; }
+    .warn { color: var(--warn); font-weight: 700; }
+
+    footer { padding: 2rem 0; color: var(--muted); font-size: .95rem; }
+
+    @media (max-width: 860px) {
+      .hero { grid-template-columns: 1fr; }
+      .grid-3 { grid-template-columns: 1fr; }
+      .grid-2 { grid-template-columns: 1fr; }
+      .row { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="logo">ENTWOOD · Little Petherick, Cornwall</div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#access">Accessibility</a>
+        <a href="#rates">Rates</a>
+        <a href="#booking" class="cta">Book</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="pill" aria-label="Dog-friendly and accessible">🐾 Dog‑friendly · ♿ Accessible</span>
+        <h1>Relax at Entwood – an accessible, dog‑friendly holiday home near Padstow</h1>
+        <p>Three comfortable bedrooms, two bathrooms (including a level‑access wetroom), a through‑floor lift, accessible kitchen and decking, and parking for two. Tucked beside Little Petherick Creek, minutes from Padstow, Wadebridge and the Camel Trail.</p>
+        <p>
+          <a href="#booking" class="cta">Check dates & request to book</a>
+        </p>
+      </div>
+      <div class="card">
+        <div class="grid grid-2" aria-label="Quick facts">
+          <div class="feature"><div class="icon">🛏️</div><div><strong>3 bedrooms</strong><br/><span class="muted">Sleeps up to 6</span></div></div>
+          <div class="feature"><div class="icon">🛁</div><div><strong>2 bathrooms</strong><br/><span class="muted">Wetroom + bath/shower</span></div></div>
+          <div class="feature"><div class="icon">🪜</div><div><strong>Through‑floor lift</strong><br/><span class="muted">Sitting use only</span></div></div>
+          <div class="feature"><div class="icon">🅿️</div><div><strong>2 parking spaces</strong></div></div>
+          <div class="feature"><div class="icon">🍳</div><div><strong>Accessible kitchen</strong><br/><span class="muted">Induction hob, oven, Nespresso</span></div></div>
+          <div class="feature"><div class="icon">📶</div><div><strong>Wi‑Fi & BT TV</strong></div></div>
+        </div>
+        <p style="margin-top: .75rem;">
+          📸 See more photos on <a href="https://www.flickr.com/gp/the_hues/YQ9WG1" target="_blank" rel="noopener">Flickr</a> and <a href="https://www.facebook.com/ZandRland/" target="_blank" rel="noopener">Facebook</a>.
+        </p>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About the space</h2>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>Bedrooms</h3>
+          <ul>
+            <li>Master (upstairs): king bed (king duvet), 4 pillows</li>
+            <li>Double (downstairs): double bed (king duvet), 4 pillows</li>
+            <li>Two singles (downstairs): standard 3‑ft singles, each with duvet & 2 pillows</li>
+          </ul>
+          <p class="muted">Please bring your own bed linen. Travel cot, highchair (bring straps), and potty available.</p>
+        </div>
+        <div class="card">
+          <h3>Kitchen & living</h3>
+          <ul>
+            <li>Induction hob, electric oven, fridge/freezer</li>
+            <li>Crockery & cookware for 6</li>
+            <li>Nespresso machine & milk frother</li>
+            <li>Dishwasher (please empty before checkout)</li>
+            <li>Dining for 8, comfy lounge, books & games</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card" style="margin-top:1rem;">
+        <h3>Outdoors</h3>
+        <p>Balconies front and rear, accessible decking with table and chairs, fenced garden backing onto Little Petherick Creek. Please note: small & clever dogs (and kids!) may find escape routes.</p>
+        <p class="muted">Two parking spaces on site. Please avoid blocking neighbours.</p>
+      </div>
+    </section>
+
+    <section id="access" class="section">
+      <h2>Accessibility</h2>
+      <div class="grid grid-3">
+        <div class="card"><strong>Through‑floor lift</strong><br/><span class="muted">Single user, seated use only (wheelchair or dining chair).</span></div>
+        <div class="card"><strong>Level‑access wetroom</strong><br/><span class="muted">Wheel‑in shower with shower chair (over‑toilet capable) & stool.</span></div>
+        <div class="card"><strong>Accessible kitchen & decking</strong><br/><span class="muted">Designed for ease of access inside & out.</span></div>
+      </div>
+    </section>
+
+    <section id="rates" class="section rates">
+      <h2>Rates (2025)</h2>
+      <div class="card">
+        <table aria-label="Rate table">
+          <thead><tr><th>Dates</th><th>Nightly</th><th>Weekly (7 nights)</th><th>After 7 nights</th></tr></thead>
+          <tbody>
+            <tr><td>July – September</td><td>£105</td><td>£700</td><td>£90 / extra night</td></tr>
+            <tr><td>January – June & October – December</td><td>£85</td><td>—</td><td>—</td></tr>
+          </tbody>
+        </table>
+        <p class="muted" style="margin:.6rem 0 0;">Minimum stay 3 nights. Final price confirmed on booking.</p>
+      </div>
+    </section>
+
+    <section id="booking" class="section booking">
+      <h2>Availability & booking request</h2>
+      <div class="grid grid-2">
+        <div class="card">
+          <form id="bookingForm" onsubmit="event.preventDefault(); handleBooking();">
+            <div class="row">
+              <div class="group">
+                <label for="arrival">Arrival</label>
+                <input id="arrival" name="arrival" type="date" required />
+              </div>
+              <div class="group">
+                <label for="departure">Departure</label>
+                <input id="departure" name="departure" type="date" required />
+              </div>
+            </div>
+            <div class="row">
+              <div class="group">
+                <label for="guests">Guests</label>
+                <select id="guests" name="guests" required>
+                  <option value="" disabled selected>Select…</option>
+                  <option>1</option><option>2</option><option>3</option>
+                  <option>4</option><option>5</option><option>6</option>
+                </select>
+              </div>
+              <div class="group">
+                <label for="dogs">Dogs</label>
+                <select id="dogs" name="dogs" required>
+                  <option value="0" selected>0</option>
+                  <option>1</option><option>2</option><option>3</option>
+                </select>
+              </div>
+            </div>
+            <div class="group">
+              <label for="name">Your name</label>
+              <input id="name" name="name" type="text" placeholder="Jane Smith" required />
+            </div>
+            <div class="group">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required />
+            </div>
+            <div class="group">
+              <label for="notes">Accessibility needs or questions (optional)</label>
+              <textarea id="notes" name="notes" rows="3" placeholder="e.g. shower chair needed, wheelchair dimensions, etc."></textarea>
+            </div>
+
+            <div class="notice" id="estimateBox">
+              <div><strong>Stay length:</strong> <span id="nights">—</span> nights</div>
+              <div><strong>Estimated total:</strong> <span id="estimate">—</span></div>
+              <div class="muted" style="margin-top:.25rem;">This is an instant estimate based on 2025 rates and a 3‑night minimum. We'll confirm availability and the final price by email.</div>
+            </div>
+
+            <div style="margin-top: .9rem; display:flex; gap:.5rem; align-items:center;">
+              <button class="cta-btn" type="submit">Request to book by email</button>
+              <span class="muted">No payment due now.</span>
+            </div>
+          </form>
+        </div>
+        <div class="card">
+          <h3>How booking works</h3>
+          <ol>
+            <li>Choose your dates (3‑night minimum) and submit a booking request.</li>
+            <li>We'll confirm availability by email and hold your dates.</li>
+            <li>You pay by bank transfer to secure the booking.</li>
+          </ol>
+          <p class="muted">We currently accept payment by bank transfer only. Details are sent on confirmation.</p>
+          <p class="muted">Check‑in after 4pm; check‑out by 11am, unless otherwise agreed.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Location</h2>
+      <div class="card">
+        <p>Entwood, Rosehill, Little Petherick, Wadebridge, Cornwall, PL27 7QT.</p>
+        <p><a href="https://www.google.com/maps/search/?api=1&query=PL27%207QT" target="_blank" rel="noopener">Open in Google Maps</a></p>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <p><strong>Contact:</strong> <a href="mailto:hueconsultantltd@gmail.com">hueconsultantltd@gmail.com</a> · 01841 540427</p>
+        <p>© <span id="year"></span> Entwood Holiday Let. Dog‑friendly · Accessible.</p>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    const arrival = document.getElementById('arrival');
+    const departure = document.getElementById('departure');
+    const nightsOut = document.getElementById('nights');
+    const estimateOut = document.getElementById('estimate');
+
+    const MS_DAY = 24 * 60 * 60 * 1000;
+
+    function isJulToSep(date){
+      const m = date.getUTCMonth(); // 0=Jan
+      return m >= 6 && m <= 8; // Jul(6) Aug(7) Sep(8)
+    }
+
+    function eachNight(start, end){
+      const nights = [];
+      let d = new Date(Date.UTC(start.getFullYear(), start.getMonth(), start.getDate()));
+      const last = new Date(Date.UTC(end.getFullYear(), end.getMonth(), end.getDate()));
+      while (d < last){
+        nights.push(new Date(d));
+        d = new Date(d.getTime() + MS_DAY);
+      }
+      return nights;
+    }
+
+    function estimatePrice(arrStr, depStr){
+      if(!arrStr || !depStr) return { nights: 0, total: 0, note: '' };
+      const a = new Date(arrStr);
+      const b = new Date(depStr);
+      if(b <= a) return { nights: 0, total: 0, note: '' };
+      const nights = Math.round((b - a) / MS_DAY);
+      if (nights < 3) return { nights, total: 0, note: 'Minimum stay is 3 nights' };
+
+      const nightsList = eachNight(a, b);
+      const allInSummer = nightsList.every(isJulToSep);
+
+      let total = 0;
+      if (allInSummer && nights >= 7){
+        total = 700 + (nights - 7) * 90; // special summer weekly + extra nights
+      } else {
+        // per‑night calculation based on month
+        total = nightsList.reduce((sum, d) => sum + (isJulToSep(d) ? 105 : 85), 0);
+      }
+      return { nights, total, note: allInSummer && nights >= 7 ? 'Includes weekly summer rate' : '' };
+    }
+
+    function updateEstimate(){
+      const { nights, total, note } = estimatePrice(arrival.value, departure.value);
+      nightsOut.textContent = nights ? String(nights) : '—';
+      if (!nights) {
+        estimateOut.textContent = '—';
+        return;
+      }
+      if (nights < 3){
+        estimateOut.innerHTML = `<span class="warn">Minimum 3 nights</span>`;
+        return;
+      }
+      const formatted = new Intl.NumberFormat('en-GB', { style: 'currency', currency: 'GBP' }).format(total);
+      estimateOut.innerHTML = `${formatted} <span class="muted">(estimate)</span> ${note ? '· ' + note : ''}`;
+    }
+
+    arrival.addEventListener('change', updateEstimate);
+    departure.addEventListener('change', updateEstimate);
+
+    function handleBooking(){
+      const form = document.getElementById('bookingForm');
+      const data = Object.fromEntries(new FormData(form).entries());
+      const { nights, total } = estimatePrice(data.arrival, data.departure);
+
+      if (nights < 3){
+        alert('Minimum stay is 3 nights.');
+        return;
+      }
+
+      const currency = new Intl.NumberFormat('en-GB', { style: 'currency', currency: 'GBP' }).format(total);
+
+      const subject = encodeURIComponent(`Entwood booking request: ${data.arrival} to ${data.departure}`);
+      const body = encodeURIComponent(
+`Hello Entwood team,
+
+I would like to request a booking:
+
+• Dates: ${data.arrival} to ${data.departure} (${nights} nights)
+• Guests: ${data.guests}
+• Dogs: ${data.dogs}
+• Name: ${data.name}
+• Email: ${data.email}
+• Accessibility needs / notes: ${data.notes || '—'}
+
+Estimated total shown on site: ${currency}
+
+Please confirm availability and payment details.
+Thanks!`
+      );
+
+      window.location.href = `mailto:hueconsultantltd@gmail.com?subject=${subject}&body=${body}`;
+    }
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
